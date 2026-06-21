@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevJSON Pro - JSON Formatter & Validator</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<div class="background-blur blur-1"></div>
+<div class="background-blur blur-2"></div>
+
+<header>
+
+    <div class="logo">
+        <i class="fa-solid fa-code"></i>
+        <span>DevJSON Pro</span>
+    </div>
+
+    <button id="themeToggle" class="theme-btn">
+        <i class="fa-solid fa-moon"></i>
+    </button>
+
+</header>
+
+<main class="container">
+
+    <section class="hero">
+
+        <h1>JSON Formatter & Validator</h1>
+
+        <p>
+            Format, validate, beautify and minify JSON instantly.
+            Built for developers, testers and students.
+        </p>
+
+    </section>
+
+    <section class="owner-card">
+
+        <div class="owner-info">
+
+            <h3>Project Owner</h3>
+
+            <p>
+                <strong>Name:</strong>
+                Detchika R
+            </p>
+
+            <p>
+                <strong>Email:</strong>
+                rdhee2015@gmail.com
+            </p>
+
+        </div>
+
+    </section>
+
+    <section class="editor-section">
+
+        <div class="editor-header">
+
+            <h2>JSON Input</h2>
+
+            <div class="stats">
+
+                <span id="charCount">
+                    Characters: 0
+                </span>
+
+                <span id="lineCount">
+                    Lines: 0
+                </span>
+
+            </div>
+
+        </div>
+
+        <textarea
+                id="jsonInput"
+                placeholder='Paste JSON here...
+Example:
+
+{
+  "name":"Detchika",
+  "role":"Developer"
+}'
+        ></textarea>
+
+    </section>
+
+    <section class="action-buttons">
+
+        <button id="formatBtn">
+            <i class="fa-solid fa-wand-magic-sparkles"></i>
+            Format JSON
+        </button>
+
+        <button id="validateBtn">
+            <i class="fa-solid fa-check"></i>
+            Validate
+        </button>
+
+        <button id="minifyBtn">
+            <i class="fa-solid fa-compress"></i>
+            Minify
+        </button>
+
+        <button id="copyBtn">
+            <i class="fa-solid fa-copy"></i>
+            Copy
+        </button>
+
+        <button id="clearBtn">
+            <i class="fa-solid fa-trash"></i>
+            Clear
+        </button>
+
+    </section>
+
+    <section class="file-actions">
+
+        <button id="uploadBtn">
+            <i class="fa-solid fa-upload"></i>
+            Upload JSON
+        </button>
+
+        <button id="downloadBtn">
+            <i class="fa-solid fa-download"></i>
+            Download JSON
+        </button>
+
+        <input
+                type="file"
+                id="fileInput"
+                accept=".json"
+                hidden
+        >
+
+    </section>
+
+    <section class="message-box">
+
+        <div id="message"></div>
+
+    </section>
+
+    <section class="features">
+
+        <div class="feature-card">
+            <i class="fa-solid fa-bolt"></i>
+            <h3>Fast Formatting</h3>
+            <p>Beautify large JSON files instantly.</p>
+        </div>
+
+        <div class="feature-card">
+            <i class="fa-solid fa-shield-halved"></i>
+            <h3>Validation</h3>
+            <p>Detect JSON errors immediately.</p>
+        </div>
+
+        <div class="feature-card">
+            <i class="fa-solid fa-cloud-arrow-down"></i>
+            <h3>Export Ready</h3>
+            <p>Download formatted JSON files.</p>
+        </div>
+
+    </section>
+
+    <section class="digital-heroes-section">
+
+        <a
+                href="https://digitalheroesco.com"
+                target="_blank"
+                class="digital-btn"
+        >
+            Built for Digital Heroes
+        </a>
+
+    </section>
+
+</main>
+
+<footer>
+
+    <p>
+        © 2026 DevJSON Pro | Developed by Detchika R
+    </p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
